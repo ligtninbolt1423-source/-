@@ -1,0 +1,6 @@
+{
+  "name": "متتبع الوقت",
+  "description": "متتبع الوقت الأسبوعي للـ PC والمذاكرة والمهام المنزلية مع دورة 7 أيام ومزامنة سحابية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

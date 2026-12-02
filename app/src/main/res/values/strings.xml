@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">متتبع الوقت</string>
+    <string name="header_title">متتبع الوقت الأسبوعي</string>
+    <string name="badge_auto_saved">محفوظ تلقائياً</string>
+    <string name="badge_weekly_reset">يتصفر كل 7 أيام</string>
+
+    <string name="action_light_mode">وضع نهاري</string>
+    <string name="action_dark_mode">وضع ليلي</string>
+    <string name="action_export_summary">تصدير الملخص</string>
+    <string name="action_reset_week">تصفير الأسبوع</string>
+    <string name="cd_toggle_theme">تبديل الوضع الليلي والنهاري</string>
+    <string name="cd_export_summary">تصدير ملخص الأسبوع</string>
+    <string name="cd_reset_week">تصفير يدوي وبدء 7 أيام جديدة</string>
+
+    <string name="cycle_banner_desc">البيانات تستمر طوال 7 أيام ثم تتصفر تلقائياً لبداية أسبوع جديد.</string>
+    <string name="cycle_range_format">الأسبوع الحالي (اليوم %1$d من 7): من %2$s إلى %3$s</string>
+    <string name="cycle_countdown_days">متبقي على التصفير التلقائي: %1$d يوم و %2$d ساعة</string>
+    <string name="cycle_countdown_hours">متبقي على التصفير التلقائي: %1$d ساعة و %2$d دقيقة</string>
+
+    <string name="summary_pc_left_label">متبقي من الـ PC (12س)</string>
+    <string name="summary_pc_used_sub">مستهلك: %1$s</string>
+    <string name="summary_study_label">إجمالي المذاكرة (7 أيام)</string>
+    <string name="summary_study_sub">يبدأ من الصفر ويُضاف بعد الانتهاء</string>
+    <string name="summary_home_label">المهام المنزلية (7 أيام)</string>
+    <string name="summary_home_sub">%1$d مهمة مسجلة</string>
+    <string name="summary_productive_label">الوقت المنتج (مذاكرة + منزل)</string>
+    <string name="summary_productive_sub">تراكمي خلال الأسبوع</string>
+
+    <string name="filter_all">الكل</string>
+    <string name="filter_pc">الـ PC</string>
+    <string name="filter_study">المذاكرة</string>
+    <string name="filter_home">المنزل</string>
+
+    <string name="card_pc_title">خانة الـ PC</string>
+    <string name="card_pc_subtitle">رصيد 12 ساعة طوال الأسبوع</string>
+    <string name="card_pc_pill_normal">رصيد 12س</string>
+    <string name="card_pc_pill_near">اقترب من الحد</string>
+    <string name="card_pc_pill_over">تجاوزت 12س!</string>
+    <string name="card_pc_consumed">المستهلك: %1$s</string>
+    <string name="card_pc_live_label">عداد جلسة PC المباشرة</string>
+    <string name="card_pc_note_label">ملاحظة (اختياري)</string>
+    <string name="card_pc_note_hint">ألعاب / مونتاج...</string>
+    <string name="card_pc_add_btn">+ إضافة للـ PC</string>
+    <string name="card_pc_log_title">سجل جلسات الـ PC (هذا الأسبوع)</string>
+
+    <string name="card_study_title">خانة المذاكرة</string>
+    <string name="card_study_subtitle">تبدأ من الصفر وتُضاف بعد الانتهاء</string>
+    <string name="card_study_pill">من 00:00</string>
+    <string name="card_study_sessions">%1$d جلسة مكتملة</string>
+    <string name="card_study_goal">هدف الأسبوع: 20س</string>
+    <string name="card_study_live_label">مؤقت المذاكرة الحالي</string>
+    <string name="card_study_note_label">المادة / الموضوع</string>
+    <string name="card_study_note_hint">مثال: رياضيات / لغة...</string>
+    <string name="card_study_add_btn">+ إضافة للمذاكرة</string>
+    <string name="card_study_log_title">سجل جلسات المذاكرة (هذا الأسبوع)</string>
+
+    <string name="card_home_title">خانة المهام المنزلية</string>
+    <string name="card_home_subtitle">تتبع وقت وأعمال البيت طوال الأسبوع</string>
+    <string name="card_home_pill">%1$d مهام</string>
+    <string name="card_home_tasks">%1$d مهمة منجزة</string>
+    <string name="card_home_total_label">إجمالي 7 أيام</string>
+    <string name="card_home_live_label">مؤقت المهمة المنزلية</string>
+    <string name="card_home_note_label">اسم المهمة</string>
+    <string name="card_home_note_hint">ترتيب الغرفة / مشتريات...</string>
+    <string name="card_home_add_btn">+ إضافة مهمة</string>
+    <string name="card_home_log_title">سجل المهام المنزلية (هذا الأسبوع)</string>
+
+    <string name="label_hours">ساعات</string>
+    <string name="label_minutes">دقائق</string>
+    <string name="btn_start">بدء</string>
+    <string name="btn_pause">إيقاف</string>
+    <string name="btn_save">حفظ</string>
+    <string name="btn_add_timer">إضافة</string>
+    <string name="btn_clear_log">مسح السجل</string>
+    <string name="cd_delete_entry">حذف العنصر</string>
+    <string name="empty_log_state">لا توجد عناصر مسجلة في هذا الأسبوع</string>
+
+    <string name="source_manual">إدخال يدوي</string>
+    <string name="source_live_timer">مؤقت مباشر</string>
+    <string name="source_quick_add">إضافة سريعة</string>
+    <string name="fallback_pc_note">جلسة PC</string>
+    <string name="fallback_study_note">جلسة مذاكرة</string>
+    <string name="fallback_home_note">مهمة منزلية</string>
+
+    <string name="msg_enter_valid_time">أدخل وقتاً أكبر من صفر أولاً</string>
+    <string name="msg_entry_added">تمت الإضافة: %1$s</string>
+    <string name="msg_entry_deleted">تم حذف العنصر</string>
+    <string name="msg_log_cleared">تم مسح السجل</string>
+    <string name="msg_timer_started">بدأ المؤقت</string>
+    <string name="msg_timer_paused">تم إيقاف المؤقت مؤقتاً</string>
+    <string name="msg_timer_zero">المؤقت عند 00:00:00</string>
+    <string name="msg_auto_reset">مرّت 7 أيام — تم تصفير الأسبوع تلقائياً!</string>
+    <string name="msg_manual_reset">تم التصفير وبدأت دورة 7 أيام جديدة</string>
+    <string name="msg_summary_copied">تم نسخ ملخص الأسبوع للحافظة</string>
+
+    <string name="dialog_reset_title">تصفير بيانات الأسبوع</string>
+    <string name="dialog_reset_message">هل تريد تصفير بيانات الأسبوع يدوياً وبدء عداد 7 أيام جديدة من اليوم؟</string>
+    <string name="dialog_clear_title">مسح السجل</string>
+    <string name="dialog_clear_message">هل تريد مسح جميع جلسات هذا القسم للأسبوع الحالي؟</string>
+    <string name="dialog_confirm">تأكيد</string>
+    <string name="dialog_cancel">إلغاء</string>
+
+    <string name="dialog_export_title">ملخص الأسبوع</string>
+    <string name="dialog_export_copy">نسخ للحافظة</string>
+    <string name="dialog_export_share">مشاركة</string>
+
+    <!-- Guest Profiles -->
+    <string name="guests_section_title">الشخصيات (دخول سريع بدون حساب)</string>
+    <string name="guests_add_button">+ شخصية جديدة</string>
+    <string name="guests_default_name">ضيف 1</string>
+    <string name="guests_dialog_create_title">إضافة شخصية جديدة (ضيف)</string>
+    <string name="guests_dialog_edit_title">تعديل الشخصية</string>
+    <string name="guests_name_label">الاسم</string>
+    <string name="guests_name_hint">مثال: أحمد / سارة / البطل...</string>
+    <string name="guests_avatar_label">اختر رمز الشخصية</string>
+    <string name="guests_delete_button">حذف الشخصية</string>
+    <string name="guests_delete_confirm_title">حذف الشخصية</string>
+    <string name="guests_delete_confirm_msg">هل تريد حذف شخصية «%1$s» وجميع سجلاتها؟</string>
+    <string name="msg_guest_switched">تم التبديل إلى: %1$s</string>
+    <string name="msg_guest_created">تم إنشاء شخصية: %1$s</string>
+    <string name="msg_guest_updated">تم تحديث بيانات: %1$s</string>
+    <string name="msg_guest_deleted">تم حذف الشخصية</string>
+    <string name="msg_guest_name_required">اكتب اسم الشخصية أولاً</string>
+    <string name="msg_guest_last_one">لا يمكن حذف الشخصية الوحيدة المتبقية</string>
+    <string name="cd_edit_guest">تعديل الشخصية</string>
+
+    <!-- Gemini AI Weekly Coach -->
+    <string name="ai_coach_title">المساعد الذكي (Gemini)</string>
+    <string name="ai_coach_subtitle">تحليل أسبوع %1$s واقتراحات ذكية للتوازن</string>
+    <string name="ai_coach_btn_open">مساعد Gemini</string>
+    <string name="ai_coach_prompt_label">اسأل المساعد الذكي عن جدولك</string>
+    <string name="ai_coach_prompt_hint">مثال: كيف أوازن بين المذاكرة والـ PC باقي الأسبوع؟</string>
+    <string name="ai_coach_send">تحليل</string>
+    <string name="ai_coach_quick_analyze">تحليل أسبوعي</string>
+    <string name="ai_coach_quick_plan">خطة باقي الأسبوع</string>
+    <string name="ai_coach_quick_balance">توازن الـ PC والمذاكرة</string>
+    <string name="ai_coach_quick_tips">نصائح للمهام المنزلية</string>
+    <string name="ai_coach_loading">جاري التفكير وتحليل بياناتك...</string>
+    <string name="ai_coach_empty_hint">اضغط على أحد الخيارات السريعة أو اكتب سؤالك ليقوم Gemini بتحليل وقتك الحالي.</string>
+    <string name="ai_coach_error_timeout">انتهت مهلة الاتصال بـ Gemini بعد 60 ثانية. حاول مرة أخرى.</string>
+    <string name="ai_coach_error_empty">لم يرجع النموذج أي نص. حاول مرة أخرى.</string>
+    <string name="ai_coach_clear">مسح الرد</string>
+</resources>
